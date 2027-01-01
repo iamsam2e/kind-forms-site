@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Mail setup — Kind Forms</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+	<a class="skip" href="#content">Skip to content</a>
+	<header class="site-header">
+		<a class="brand" href="../index.html">Kind Forms</a>
+		<nav class="nav" aria-label="Site">
+			<a href="../index.html">Home</a>
+			<a href="../pricing.html">Pricing</a>
+			<a href="index.html">Docs</a>
+		</nav>
+	</header>
+	<main id="content" class="docs-layout">
+		<nav class="docs-nav" aria-label="Documentation">
+			<a href="index.html">Overview</a>
+			<a href="getting-started.html">Getting started</a>
+			<a href="mail.html" aria-current="page">Mail setup</a>
+		</nav>
+		<div class="docs-body">
+			<h1>Mail setup</h1>
+			<p>WordPress mail often lands in spam. Kind Forms can send through the mailbox you already use. Turn on SMTP, pick a host, then send a test email.</p>
+			<h2>Fastmail</h2>
+			<p>Choose the Fastmail preset. Host <code>smtp.fastmail.com</code>, port <code>465</code>, SSL. Username is your full Fastmail address. Password is an app password from Fastmail settings, not your normal login.</p>
+			<h2>Gmail or Google Workspace</h2>
+			<p>Choose the Gmail preset. Host <code>smtp.gmail.com</code>, port <code>587</code>, TLS. Use an app password. Sign in with Google is planned for Pro.</p>
+			<h2>SiteGround</h2>
+			<p>Choose the SiteGround preset. Copy the outgoing server from Site Tools, Email, Accounts, Mail Configuration. Port <code>587</code>, TLS, and the mailbox password.</p>
+			<h2>Local testing</h2>
+			<p>On the development stack, choose Local Mailpit. Host <code>mailpit</code>, port <code>1025</code>, encryption none. Read messages at <code>http://localhost:8025</code>.</p>
+		</div>
+	</main>
+	<footer class="site-footer">
+		<p>Kind Forms docs</p>
+	</footer>
+</body>
+</html>

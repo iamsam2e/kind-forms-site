@@ -1,0 +1,8 @@
+{
+  "name": "kind-forms-site",
+  "private": true,
+  "description": "Kind Forms marketing and documentation site.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
